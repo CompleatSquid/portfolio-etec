@@ -1,0 +1,87 @@
+/* Reseta margens padrão do navegador e melhora o cálculo de tamanho */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {   
+    background-color: #f4f4f9; /* Um cinza bem clarinho e suave para o fundo */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte moderna */
+    color: #333; /* Cor do texto padrão mais agradável que o preto puro */
+    line-height: 1.6; /* Espaçamento entre as linhas para facilitar a leitura */
+}
+
+/* Container para limitar a largura máxima do site e centralizar */
+.site-wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra suave ao redor do site */
+}
+
+/* Estilo do container da logo */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Estilo da imagem (logo) */
+.foto {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%; /* Deixa a logo redondinha (opcional) */
+    object-fit: cover;
+    border: 2px solid #b20000;
+}
+
+/* Estilização do Título Principal (h1) */
+h1 {    
+    font-size: 1.5rem;
+    text-align: center;
+    color: white;
+    background-color: #b20000;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* Estilização do Subtítulo (h2) */
+h2 {   
+    font-size: 1.2rem;
+    color: #b20000;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* Parágrafos */
+p {
+    color: #666;
+    font-size: 1rem;
+}
+.container-carrossel{
+    width:100% ;
+    overflow-x: auto;
+    margin-top: 20px;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+}
+.carrossel-imagens{
+    display: flex;
+    gap: 15px;
+}
+.carrossel-imagens img {
+    width: 250px;       /* Largura fixa para o carrossel */
+    height: 150px;      /* Altura fixa */
+    object-fit: cover;  /* Mantém a proporção da imagem sem distorcer */
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex-shrink: 0;     /* Impede que as imagens encolham */
+
+}
