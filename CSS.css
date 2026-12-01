@@ -40,6 +40,13 @@ h1 {
     border-radius: 6px;
     margin-bottom: 20px;
 }
+.section{
+    margin-top: 2px solid  #eee ;
+    margin-bottom: 2px solid  #eee ;
+   border-bottom: 2px solid #eee;
+   border-top: 2px solid #eee;
+    
+}
 
 h2 {   
     font-size: 1.2rem;
@@ -88,7 +95,7 @@ body.modo-escuro .site-wrapper{
     box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);;
 }
 body.modo-escuro p{
-    color: #b0b0b0;
+    color: #e0e0e0;
 }
 body.fonte-dif{
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
